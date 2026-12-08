@@ -9,7 +9,7 @@ permalink: /indexgh.html
 
 # WILLKOMMEN!
 
-Wir begrüßen Besucher im Schützenpark bei Tageslicht von Mai bis November. Beim Verlassen des Parks sollten Sie mitgebrachte Gegenstände mitnehmen. Sie werden zudem freundlicherweise gebeten, diesen Schauplatz zu schonen, indem sie Wildtieren, Pflanzen und Gegenständen keinen Schaden zufügen. Gehwege sind genau einzuhalten. Fahrräder und motorisierte Fahrzeuge sind im Park nicht zugelassen. Besucher sind auch willkommen, die Auslagen von Erinnerungsstücken des Schützenparks zu besichtigen: im Atrium des Heritage Courts am Schützenpark, 3401 Schuetzen Lane, Davenport, IA USA 52804-4353.
+Wir begrüßen Besucher im Schützenpark bei Tageslicht von Mai bis November. Beim Verlassen des Parks sollten Sie mitgebrachte Gegenstände mitnehmen. Sie werden zudem freundlicherweise gebeten, diesen Schauplatz zu schonen, indem sie Wildtieren, Pflanzen und Gegenständen keinen Schaden zufügen. Gehwege sind genau einzuhalten. Fahrräder und motorisierte Fahrzeuge sind im Park nicht zugelassen. 
 
 Email: [SchuetzenPark@yahoo.com](SchuetzenPark@yahoo.com)
 
