@@ -9,7 +9,7 @@ permalink: /indexgl.html
 
 # Moin!
 
-Wi begröten de Besökers in de Schüttenpark bi Daglücht vun Mai to November. Wenn ji rutgeit ut den Park, denn schüllt ji den Krom mitnehm, de ji mitbröcht hevt. Wi beet ju ook fründlich, düssen Flach to schoon un wille Deer, Planten un Krom nich to maltreteern. Ton loopen is de Wech dor. Drohtesels un Fohrtüüg mit Mator sünt nich tolaaten in den Park. Besökers sünt ok willkamen, de Utstellung mit Souvenirs vun den Schüttenpark antokieken: in den Atrium vun den Heritage Center an den Schüttenpark, 3401 Schuetzen Lane, Davenport, IA USA 52804-4353.
+Wi begröten de Besökers in de Schüttenpark bi Daglücht vun Mai to November. Wenn ji rutgeit ut den Park, denn schüllt ji den Krom mitnehm, de ji mitbröcht hevt. Wi beet ju ook fründlich, düssen Flach to schoon un wille Deer, Planten un Krom nich to maltreteern. Ton loopen is de Wech dor. Drohtesels un Fohrtüüg mit Mator sünt nich tolaaten in den Park. 
 
 Email: [SchuetzenPark@yahoo.com](SchuetzenPark@yahoo.com)
 
