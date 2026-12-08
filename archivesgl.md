@@ -6,7 +6,7 @@ permalink: /archivesgl.html
 
 # {{page.title}}
 
-De Schuetzenpark-Gill hett een heel Deel vun Tueueg und Tuegnissen to besinnen ut dem Schuetzenpark, as Krus und Organisatschionen weern eng tosamen mit de Gegend. Dortwueschen suend Fotos, Baenner, Nadeln, Medaillen, Chroeoenks, Ansichtskoorten, Boekers, Schiller, Notenblaetter, Plaans, Landkoorten und annere Scharteeken, wo dat to veel weer, se all to noemen. Mang unsere Tuegnisse sind Saaken vun de Davenport Turngemeinde, de N. W. Davenport Turner, de East Davenport Turners, de Saengerfest Behoerde, dem Chiropraktischen Sanatorium und tweerlei duetsch-amerikanischen Krus und eenzelne Lueued. Uemschau voer all Lueued is Dag voer Dag vun clock 9 to 17 in 3401 Schuetzen Lane, Davenport Iowa. Afspraken voer dat Ankieken vun annere Saaken de interesseern suend moeglich doer Frageree an den Park uenner [SchuetzenPark@yahoo.com](mailto:SchuetzenPark@yahoo.com).
+De Schuetzenpark-Gill hett een heel Deel vun Tueueg und Tuegnissen to besinnen ut dem Schuetzenpark, as Krus und Organisatschionen weern eng tosamen mit de Gegend. Dortwueschen suend Fotos, Baenner, Nadeln, Medaillen, Chroeoenks, Ansichtskoorten, Boekers, Schiller, Notenblaetter, Plaans, Landkoorten und annere Scharteeken, wo dat to veel weer, se all to noemen. Mang unsere Tuegnisse sind Saaken vun de Davenport Turngemeinde, de N. W. Davenport Turner, de East Davenport Turners, de Saengerfest Behoerde, dem Chiropraktischen Sanatorium und tweerlei duetsch-amerikanischen Krus und eenzelne Lueued. Afspraken voer dat Ankieken vun annere Saaken de interesseern suend moeglich doer Frageree an den Park uenner [SchuetzenPark@yahoo.com](mailto:SchuetzenPark@yahoo.com).
 
 <style>
 
