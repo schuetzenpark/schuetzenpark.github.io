@@ -6,7 +6,7 @@ permalink: /archives.html
 
 # {{page.title}}
 
-The Schuetzenpark Gilde has an extensive collection of historic materials and memorabilia from Schuetzen Park, as well as the groups and organizations closely related to the site. Our collection contains photographs, ribbons, pins, medals, chronicles, post cards, books, plaques, sheet music, programs, maps and other objects too numerous to list. Our collections includes items from the Davenport Turngemeinde, N.W. Davenport Turners, East Davenport Turners, Saengerfest Behoerde, Chiropratic Sanitarium and other misc. German-American groups and individuals.
+The Schuetzenpark Gilde has an extensive collection of historic materials and memorabilia from Schuetzen Park, as well as the groups and organizations closely related to the site. Our collection contains photographs, ribbons, pins, medals, chronicles, post cards, books, plaques, sheet music, programs, maps and other objects too numerous to list. Our collections includes items from the Davenport Turngemeinde, N.W. Davenport Turners, East Davenport Turners, Saengerfest Behoerde, Chiropratic Sanitarium and other misc. German-American groups and individuals. Images without watermarks may be obtained at our discretion by contacting us at <a href="mailto:SchuetzenPark@Yahoo.com">SchuetzenPark@Yahoo.com</a>.
 
 <style>
 
